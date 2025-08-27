@@ -1,0 +1,15 @@
+# Use PHP for .php files
+AddType application/x-httpd-php .php
+
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Prevent directory listing
+Options -Indexes
+
+# Force HTTPS (optional)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Allow cross-origin (optional for form AJAX)
+# Header set Access-Control-Allow-Origin "*"
